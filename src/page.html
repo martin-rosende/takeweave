@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en" data-type="software">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="page-type" content="software"><meta name="site-kind" content="software">
+<meta name="description" content="Measure drift, align two recordings and export a synchronized WAV locally.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; worker-src blob:; media-src blob:">
+<title>Takeweave — Audio alignment</title>
+<style>/*STYLE*/</style>
+<body><main>
+<header><div class="brand"><svg viewBox="0 0 42 32" width="42" height="32" aria-hidden="true"><path stroke="#007b64" d="M1 7H9Q14 7 20 16T32 25H41" fill="none" stroke-width="5"/><path stroke="#ed5238" d="M1 25H9Q14 25 20 16T32 7H41" fill="none" stroke-width="5"/></svg>Takeweave</div><div class="actions"><span id="mode">Synthetic demo</span><button id="reset">Reset demo</button><button class="dark" id="open">＋ Add recordings</button></div></header>
+<div id="intro"><div><h1>Two takes. One clock.</h1><p id="summary" role="status">Finding shared sounds…</p></div><div class="switch" aria-label="Playback mode"><button id="before" aria-pressed="true">Original</button><button id="after" aria-pressed="false">Aligned</button></div></div>
+<section id="desk" aria-label="Audio timeline">
+<div id="stage"><canvas id="wave" aria-label="Waveforms and corresponding sound anchors"></canvas><input id="seek" aria-label="Recording position" type="range" min="0" max="100000" value="0">
+<div class="tag ref">A　Reference</div><div class="tag take">B　Second take</div>
+</div>
+<div class="transport"><div><button id="play" aria-label="Play">▶</button><output id="time">00:00.00</output><span id="length"></span></div>
+<div id="listen"><label for="mix">Listen</label><select id="mix"><option value="both">A + B</option><option value="a">A only</option><option value="b">B only</option></select></div>
+<div><button id="cut">Find cut</button><button id="minus" aria-label="Zoom out">−</button><button id="plus" aria-label="Zoom in">＋</button></div></div>
+</section>
+<div class="results"><div class="numbers" id="numbers"></div><button id="save" class="dark" disabled>Export aligned WAV ↓</button></div>
+<details id="more"><summary>Alignment report</summary><div id="report"></div><button id="json">Save analysis ↓</button></details>
+<footer>Local processing · Mono WAV · Your audio stays on this device.</footer>
+</main>
+<dialog id="dialog"><form id="form"><div class="top"><h2>Add recordings</h2><button type="button" id="close" aria-label="Close">×</button></div>
+<p>Choose two recordings of the same event. Use files with clear shared sound, 8 seconds to 10 minutes each, within 8 seconds of sync.</p>
+<label>A · Reference<input type="file" id="a" accept="audio/*" required></label>
+<label>B · Take to align<input type="file" id="b" accept="audio/*" required></label>
+<p>WAV recommended. Other formats depend on your browser. The mixdown and export are mono at 24 kHz.</p>
+<p id="error" role="alert"></p><button class="dark" id="run">Align recordings</button></form></dialog>
+<script>/*APP*/</script></body></html>

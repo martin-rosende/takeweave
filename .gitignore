@@ -1,0 +1,10 @@
+.DS_Store
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.json
+*.mp4
+node_modules/
+__pycache__/
+.taste-skill/
