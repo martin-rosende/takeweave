@@ -1,5 +1,7 @@
 # Takeweave · Audio sync and drift correction
 
+[**Open the live editor**](https://martin-rosende.github.io/takeweave/) · No signup or upload. Press Play and switch to Aligned.
+
 Two recorders capture the same event. One starts late, drifts and drops a chunk of audio. Sliding the track fixes one end and breaks the other.
 
 [![Two paper tapes drift apart. A thread links matching sounds and pulls the tapes into sync.](docs/film.webp)](https://github.com/martin-rosende/takeweave/releases/download/v0.1.0/Takeweave.mp4)
