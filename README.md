@@ -1,8 +1,12 @@
 # Takeweave · Audio sync and drift correction
 
-Two recorders start together. Halfway through, one drops a chunk of audio. Sliding the track fixes one end and breaks the other.
+Two recorders capture the same event. One starts late, drifts and drops a chunk of audio. Sliding the track fixes one end and breaks the other.
 
-**[Download the offline editor](https://github.com/martin-rosende/takeweave/raw/refs/heads/feature/first-version/index.html)** · [How synchronization works](docs/method.md) · [Run the benchmark](tests/benchmark.js)
+[![Two paper tapes drift apart. A thread links matching sounds and pulls the tapes into sync.](docs/film.webp)](https://github.com/martin-rosende/takeweave/releases/download/v0.1.0/Takeweave.mp4)
+
+[Watch the 30-second film with sound](https://github.com/martin-rosende/takeweave/releases/download/v0.1.0/Takeweave.mp4) · The animation illustrates the clock drift at 20× scale.
+
+**[Download the offline editor](https://github.com/martin-rosende/takeweave/releases/download/v0.1.0/index.html)** · [How synchronization works](docs/method.md) · [Run the benchmark](tests/benchmark.js)
 
 ![Two takes with a 420 ms start offset and a missing section at 24 seconds](docs/studio.png)
 
